@@ -1,0 +1,54 @@
+.sort-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.sort-card {
+  text-align: center;
+  width: calc(50% - 0.75rem);
+}
+
+.sort-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1rem;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  min-height: 180px;
+}
+
+.sort-bar {
+  align-self: flex-end;
+  width: 100%;
+  transition: background-color 0.15s ease;
+}
+
+.sort-bar-default {
+  background-color: #90cdf4;
+}
+
+.sort-bar-compare {
+  background-color: #faf089;
+}
+
+.sort-bar-swap {
+  background-color: #f6ad55;
+}
+
+.sort-bar-sorted {
+  background-color: #68d391;
+}
+
+@media (max-width: 768px) {
+  .sort-card {
+    width: 100%;
+  }
+
+  .container {
+    padding: 1rem;
+  }
+}

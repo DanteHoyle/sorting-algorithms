@@ -1,0 +1,33 @@
+@import "normalize.css";
+@import "sort.css";
+@import "playback.css";
+
+* {
+  font-family: "SF Mono", "Fira Code", "Consolas", monospace;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f7fa;
+  color: #2d3748;
+}
+
+h1 {
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  margin-bottom: 1.5rem;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 2.5rem;
+}
+
+h2 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #4a5568;
+  margin-bottom: 0.75rem;
+}
+
